@@ -31,7 +31,7 @@ apscheduler==3.10.4 # for resetting budget in background
 fastapi-sso==0.16.0 # admin UI, SSO
 pyjwt[crypto]==2.9.0
 python-multipart==0.0.18 # admin UI
-Pillow==11.0.0
+Pillow==11.3.0
 azure-ai-contentsafety==1.0.0 # for azure content safety
 azure-identity==1.16.1 # for azure content safety
 azure-keyvault==4.2.0 # for azure KMS integration
@@ -41,7 +41,7 @@ opentelemetry-sdk==1.25.0
 opentelemetry-exporter-otlp==1.25.0
 sentry_sdk==2.21.0 # for sentry error handling
 detect-secrets==1.5.0 # Enterprise - secret detection / masking in LLM requests
-cryptography==44.0.1
+cryptography==46.0.7
 tzdata==2025.1 # IANA time zone database
 litellm-proxy-extras==0.4.5 # for proxy extras - e.g. prisma migrations
 ### LITELLM PACKAGE DEPENDENCIES
