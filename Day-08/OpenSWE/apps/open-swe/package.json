@@ -41,7 +41,7 @@
     "@openswe/shared": "*",
     "bcrypt": "^6.0.0",
     "diff": "^8.0.1",
-    "hono": "^4.8.3",
+    "hono": "^4.12.25",
     "jsonwebtoken": "^9.0.2",
     "langchain": "^0.3.26",
     "langsmith": "^0.3.29",
@@ -73,7 +73,7 @@
     "turbo": "^2.5.0",
     "typescript": "~5.7.2",
     "typescript-eslint": "^8.22.0",
-    "vitest": "^3.2.3"
+    "vitest": "^3.2.6"
   },
   "packageManager": "yarn@3.5.1",
   "description": "The core LangGraph agent application that powers Open SWE's autonomous code understanding, planning, and execution capabilities.",
